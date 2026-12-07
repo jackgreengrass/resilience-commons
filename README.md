@@ -1,2 +1,2 @@
 # resilience-commons
-Open knowledge for climate-resilient communities across the United Kingdom.
+Free, open knowledge for resilient communities and environments across the United Kingdom.
